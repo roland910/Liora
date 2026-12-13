@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8eaf4">
+<title>For Liora ♡</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#51445f;--muted:#897d94;--pink:#d99fbe;--lav:#a995d1}
+body{margin:0;min-height:100vh;padding:24px 14px;display:grid;place-items:center;overflow-x:hidden;
+font-family:Arial,sans-serif;color:var(--ink);background:linear-gradient(135deg,#fff0f5,#f0eaff 58%,#fff8eb);background-size:200% 200%;animation:bgshift 14s ease infinite}
+@keyframes bgshift{0%,100%{background-position:0 0}50%{background-position:100% 100%}}
+.spark{position:fixed;z-index:0;color:#b69acb;pointer-events:none;animation:float 5s ease-in-out infinite}
+.a{top:8%;left:8%;font-size:27px}.b{top:16%;right:9%;font-size:24px;animation-delay:1s}.c{bottom:10%;left:11%;font-size:23px;animation-delay:2s}.d{bottom:8%;right:10%;font-size:28px;animation-delay:3s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-18px) rotate(12deg)}}
+.confetti{position:fixed;z-index:0;top:-35px;left:var(--x);font-size:var(--size);color:var(--color);opacity:.72;pointer-events:none;animation:fall var(--dur) linear infinite;animation-delay:var(--delay)}
+@keyframes fall{0%{transform:translateY(-5vh) rotate(0);opacity:0}12%{opacity:.8}88%{opacity:.8}100%{transform:translateY(110vh) rotate(520deg);opacity:0}}
+.deck{width:min(100%,520px);position:relative;z-index:1}
+input{position:absolute;opacity:0;pointer-events:none}
+.slide{display:none;min-height:590px;padding:38px 25px 28px;text-align:center;background:#ffffffeb;border:1px solid white;border-radius:30px;box-shadow:0 22px 65px #8f76a522;align-items:center;justify-content:center;flex-direction:column;position:relative;overflow:hidden;animation:cardin .65s cubic-bezier(.2,.8,.2,1) both}
+.slide:before{content:"";position:absolute;inset:10px;border:1px solid #f0dfed;border-radius:23px;pointer-events:none}
+#s1:checked~.slides .p1,#s2:checked~.slides .p2,#s3:checked~.slides .p3,#s4:checked~.slides .p4,#s5:checked~.slides .p5{display:flex}
+@keyframes cardin{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.kicker{font-size:10px;letter-spacing:3px;font-weight:bold;color:#a27eae}
+h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(39px,10vw,55px);line-height:1.08;margin:17px 0 12px}
+h2{font-family:Georgia,serif;font-size:32px;font-weight:normal;margin:12px 0}
+p{color:var(--muted);font-size:16px;line-height:1.8;max-width:370px;margin:10px auto}
+.emoji{font-size:75px;margin:20px 0;filter:drop-shadow(0 8px 8px #e7c9df);animation:bob 2.8s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+.glow{animation:glow 2.5s ease-in-out infinite}
+@keyframes glow{0%,100%{text-shadow:0 0 0 #f3cbe3}50%{text-shadow:0 0 18px #e7b6d6}}
+.nav{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+.nav label{cursor:pointer;display:inline-block;padding:13px 20px;border-radius:30px;color:white;font-weight:bold;font-size:14px;background:linear-gradient(100deg,#d99fbe,#a995d1);box-shadow:0 8px 20px #b99abe33;transition:transform .2s,box-shadow .2s}
+.nav label:hover{transform:translateY(-3px);box-shadow:0 12px 24px #b99abe55}
+.nav .back{background:#fff;color:#917da1;border:1px solid #e9ddec;box-shadow:none}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:17px}
+.dots label{width:8px;height:8px;border-radius:20px;background:#e5d8e9;cursor:pointer;transition:all .25s}
+#s1:checked~.dots label[for=s1],#s2:checked~.dots label[for=s2],#s3:checked~.dots label[for=s3],#s4:checked~.dots label[for=s4],#s5:checked~.dots label[for=s5]{background:#ad8cbd;width:23px}
+.note{padding:19px;border-radius:20px;background:#fff4f9;margin-top:12px;text-align:left;line-height:1.85;color:#6d5c76;font-size:15px;box-shadow:inset 0 0 0 1px #f5e4ee}
+.signature{text-align:right;font-family:Georgia,serif;font-style:italic;color:#a27eae;margin-top:12px}
+.footer{font-size:11px;color:#aa9eae;margin-top:23px;text-align:center}
+.balloons{font-size:38px;letter-spacing:12px;animation:sway 3s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+</style>
+</head>
+<body>
+<span class="spark a">✧</span><span class="spark b">♡</span><span class="spark c">✦</span><span class="spark d">✧</span>
+<span class="confetti" style="--x:5%;--size:18px;--color:#d99fbe;--dur:12s;--delay:-2s">♡</span>
+<span class="confetti" style="--x:17%;--size:15px;--color:#a995d1;--dur:15s;--delay:-8s">✦</span>
+<span class="confetti" style="--x:31%;--size:19px;--color:#e5b8a9;--dur:13s;--delay:-5s">✧</span>
+<span class="confetti" style="--x:47%;--size:16px;--color:#d99fbe;--dur:16s;--delay:-11s">♡</span>
+<span class="confetti" style="--x:62%;--size:18px;--color:#a995d1;--dur:14s;--delay:-4s">✿</span>
+<span class="confetti" style="--x:78%;--size:16px;--color:#e5b8a9;--dur:12s;--delay:-9s">✦</span>
+<span class="confetti" style="--x:92%;--size:20px;--color:#d99fbe;--dur:15s;--delay:-6s">♡</span>
+<main class="deck">
+<input type="radio" name="slide" id="s1" checked><input type="radio" name="slide" id="s2"><input type="radio" name="slide" id="s3"><input type="radio" name="slide" id="s4"><input type="radio" name="slide" id="s5">
+<div class="slides">
+<section class="slide p1">
+<div class="kicker">A LITTLE BIRTHDAY SURPRISE</div>
+<h1 class="glow">Happy Birthday,<br>Liora ♡</h1>
+<p>A tiny page made just to send a little happiness your way.</p>
+<div class="emoji">🎂</div><div class="balloons">🎈 🎀 🎈</div>
+<p class="small">A little something made especially for your day.</p>
+<div class="nav"><label for="s2">Start the surprise ✨</label></div>
+</section>
+<section class="slide p2">
+<div class="kicker">SLIDE 02 · YOUR SPECIAL DAY</div>
+<div class="emoji">🎈🌷</div><h2>Today is all about you!</h2>
+<p>I hope your day is filled with lovely moments, happy surprises, your favourite things, and people who make you smile.</p>
+<p>You deserve a day that feels as lovely as you are. ♡</p>
+<div class="nav"><label class="back" for="s1">← Back</label><label for="s3">Next →</label></div>
+</section>
+<section class="slide p3">
+<div class="kicker">SLIDE 03 · A FEW WISHES</div>
+<div class="emoji">🌟</div><h2>Wishing you...</h2>
+<p>♡ Lots of reasons to laugh</p><p>♡ New memories to treasure</p><p>♡ Good things to look forward to</p><p>♡ Confidence to chase what you love</p><p>♡ A year full of happy little surprises</p>
+<div class="nav"><label class="back" for="s2">← Back</label><label for="s4">Next →</label></div>
+</section>
+<section class="slide p4">
+<div class="kicker">SLIDE 04 · A LITTLE NOTE</div>
+<div class="emoji">💌</div><h2>Dear Liora,</h2>
+<div class="note">Even though we only recently became friends, I wanted to make you a little something for your special day. I hope this next year brings you plenty of happiness, laughter, good memories, and lovely surprises. Have an amazing birthday, and I hope today gives you lots of reasons to smile. ♡<div class="signature">— your online friend</div></div>
+<div class="nav"><label class="back" for="s3">← Back</label><label for="s5">One last thing →</label></div>
+</section>
+<section class="slide p5">
+<div class="kicker">SLIDE 05 · THE LAST PAGE</div>
+<div class="emoji">🎂✨</div><h2 class="glow">Make a wish, Liora!</h2>
+<p>May this next chapter bring you unexpected joy, kind people, exciting adventures, and many beautiful memories.</p>
+<h1 style="font-size:38px">Have the best birthday! ♡</h1>
+<p class="small">Made with a little time & lots of good wishes.</p>
+<div class="nav"><label class="back" for="s4">← Back</label><label for="s1">↻ Replay</label></div>
+</section>
+</div>
+<div class="dots"><label for="s1" aria-label="Slide 1"></label><label for="s2" aria-label="Slide 2"></label><label for="s3" aria-label="Slide 3"></label><label for="s4" aria-label="Slide 4"></label><label for="s5" aria-label="Slide 5"></label></div>
+<div class="footer">five little pages, floating sparkles & birthday magic ✨</div>
+</main>
+</body>
+</html>
